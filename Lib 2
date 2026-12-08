@@ -9530,9 +9530,9 @@ function Library:CreateWindow(WindowInfo)
                     Parent = Button,
                 }); table.insert(Library.SpecificCorners, ButtonCorner)
 
-                --// Hover Outline (tabbox) \\--
+                // Hover Outline \\--
                 local boxHoverStroke = New("UIStroke", {
-                    ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+                    ApplyStrokeMode = Enum.ApplyStrokeMode.Inner,
                     Color = Color3.fromRGB(255, 255, 255),
                     LineJoinMode = Enum.LineJoinMode.Round,
                     Thickness = 1,
@@ -9540,6 +9540,7 @@ function Library:CreateWindow(WindowInfo)
                     ZIndex = 10,
                     Parent = Button,
                 })
+
 
                 local ButtonContent = New("Frame", {
                     AnchorPoint = Vector2.new(0.5, 0.5),
@@ -10199,9 +10200,9 @@ function Library:CreateWindow(WindowInfo)
             Tab:Show()
         end
 
-        --// Hover Outline \\--
+        // Hover Outline \\--
         local hoverStroke = New("UIStroke", {
-            ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+            ApplyStrokeMode = Enum.ApplyStrokeMode.Inner,
             Color = Color3.fromRGB(255, 255, 255),
             LineJoinMode = Enum.LineJoinMode.Round,
             Thickness = 1,
@@ -10524,9 +10525,9 @@ function Library:CreateWindow(WindowInfo)
             Tab:Show()
         end
 
-        --// Hover Outline \\--
+        // Hover Outline \\--
         local hoverStroke = New("UIStroke", {
-            ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+            ApplyStrokeMode = Enum.ApplyStrokeMode.Inner,
             Color = Color3.fromRGB(255, 255, 255),
             LineJoinMode = Enum.LineJoinMode.Round,
             Thickness = 1,
