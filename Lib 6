@@ -10200,13 +10200,13 @@ function Library:CreateWindow(WindowInfo)
         end
 
         --// Hover Outline \\--
-        --// Hover Outline \\--
         local hoverStroke = New("UIStroke", {
-            ApplyStrokeMode = Enum.ApplyStrokeMode.Inner,
+            ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
             Color = Color3.fromRGB(255, 255, 255),
             LineJoinMode = Enum.LineJoinMode.Round,
             Thickness = 1,
             Transparency = 1,
+            ZIndex = 10,
             Parent = TabButton,
         })
 
@@ -10219,7 +10219,6 @@ function Library:CreateWindow(WindowInfo)
             Tab:Hover(false)
             TweenService:Create(hoverStroke, Library.TweenInfo, { Transparency = 1 }):Play()
         end)
-
         TabButton.MouseButton1Click:Connect(Tab.Show)
 
         Library.Tabs[Name] = Tab
